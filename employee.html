@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee List</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 28px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #4CAF50;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:hover {
+            background: #f5f5f5;
+        }
+
+        .badge {
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .badge-it { background: #e3f2fd; color: #1976d2; }
+        .badge-hr { background: #fce4ec; color: #c62828; }
+        .badge-finance { background: #e8f5e9; color: #2e7d32; }
+        .badge-marketing { background: #fff3e0; color: #e65100; }
+        .badge-sales { background: #f3e5f5; color: #6a1b9a; }
+
+        .salary {
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        .count {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>👥 Employee List</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Department</th>
+                    <th>Salary</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>John Smith</td>
+                    <td>john.smith@company.com</td>
+                    <td><span class="badge badge-it">IT</span></td>
+                    <td class="salary">$75,000</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Emily Johnson</td>
+                    <td>emily.johnson@company.com</td>
+                    <td><span class="badge badge-hr">HR</span></td>
+                    <td class="salary">$65,000</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Michael Brown</td>
+                    <td>michael.brown@company.com</td>
+                    <td><span class="badge badge-finance">Finance</span></td>
+                    <td class="salary">$82,000</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Sarah Davis</td>
+                    <td>sarah.davis@company.com</td>
+                    <td><span class="badge badge-marketing">Marketing</span></td>
+                    <td class="salary">$70,000</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>David Wilson</td>
+                    <td>david.wilson@company.com</td>
+                    <td><span class="badge badge-it">IT</span></td>
+                    <td class="salary">$78,000</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Lisa Martinez</td>
+                    <td>lisa.martinez@company.com</td>
+                    <td><span class="badge badge-hr">HR</span></td>
+                    <td class="salary">$68,000</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>James Taylor</td>
+                    <td>james.taylor@company.com</td>
+                    <td><span class="badge badge-finance">Finance</span></td>
+                    <td class="salary">$90,000</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Maria Anderson</td>
+                    <td>maria.anderson@company.com</td>
+                    <td><span class="badge badge-marketing">Marketing</span></td>
+                    <td class="salary">$72,000</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>Robert Thomas</td>
+                    <td>robert.thomas@company.com</td>
+                    <td><span class="badge badge-it">IT</span></td>
+                    <td class="salary">$85,000</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>Jennifer White</td>
+                    <td>jennifer.white@company.com</td>
+                    <td><span class="badge badge-sales">Sales</span></td>
+                    <td class="salary">$71,000</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="count">
+            <strong>Total Employees:</strong> 10 &nbsp;|&nbsp; 
+            <strong>Departments:</strong> 5 &nbsp;|&nbsp; 
+            <strong>Average Salary:</strong> $75,600
+        </div>
+    </div>
+</body>
+</html>
